@@ -1,0 +1,7 @@
+Small Clinic update 003
+1. Back up your current smallclinic database first.
+2. In phpMyAdmin select database `smallclinic`.
+3. Run database/migrations/003_user_profile_image.sql once. It adds users.profile_image for all three account roles.
+4. The existing 001_professional_modules.sql migration creates doctor_schedules and reviews. If these tables do not exist yet, run migration 001 first, then migration 002, then migration 003.
+5. Keep uploads/ writable by the PHP/web server. Profile photos accept JPG, PNG and WEBP up to 3 MB.
+6. Existing patients/doctors and appointments are not deleted or reset.

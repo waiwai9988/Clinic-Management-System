@@ -1,0 +1,8 @@
+Small Clinic update - 2026-12-05
+=================================
+1. Replaced the long public landing page with a clean welcome screen and one main Sign In action.
+2. Sign In now leads to Patient and Admin portal choices. Existing login URLs and role checks are preserved.
+3. Added profile_image to the fresh-install SQL schema to match the profile and navbar code.
+4. Patient profile details are now read/updated using the authenticated user_id, reducing dependence on a separate session patient_id value.
+5. Existing database: run database/migrations/003_user_profile_image.sql once in phpMyAdmin if users.profile_image does not exist.
+6. Existing login, registration, dashboard, patient/admin modules and database tables were otherwise left in place.

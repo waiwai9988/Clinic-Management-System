@@ -1,0 +1,9 @@
+SMALL CLINIC - DOCTOR SCHEDULE
+
+1. Import the main database/smallclinic.sql if setting up a new database.
+2. If you already have the database, run database/migrations/005_admin_doctor_schedules.sql only when the doctor_schedules table does not exist.
+3. Sign in as Admin and open Doctor Schedule in the top navigation.
+4. Add a doctor, weekday, start time and end time. Keep Active checked to publish it.
+5. Patients can see published weekly availability on the Doctors page. Booking requests outside the doctor's published weekday/time are rejected.
+
+Schedule is a recurring weekly schedule (Monday-Sunday), not a one-off date calendar.
